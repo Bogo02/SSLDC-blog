@@ -3,3 +3,6 @@ description: Automated static blog deployed via GitHub Actions
 url: "https://bogo02.github.io"
 baseurl: "/SSDLC-blog"
 theme: minima
+
+plugins:
+  - jekyll-feed
