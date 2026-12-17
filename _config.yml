@@ -1,3 +1,5 @@
 title: SSDLC Project Blog
 description: Automated static blog deployed via GitHub Actions
+url: "https://bogo02.github.io"
+baseurl: "/SSDLC-blog"
 theme: minima
