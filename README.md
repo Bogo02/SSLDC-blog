@@ -1,10 +1,11 @@
-# SSLDC-blog
-Initial setup for a static blog deployed on GitHub Pages with automated CI/CD and basic SSDLC hygiene.
+# SSDLC Project Blog
 
-## Current Setup Status
-- **Repository:** Public to enable free GitHub Pages hosting.
-- **Hosting:** GitHub Pages configured with **GitHub Actions** as the source and **Enforce HTTPS** enabled.
-- **Project Configuration:** Initialized `Gemfile` and `_config.yml` for a Jekyll static blog.
+Automated Jekyll blog deployed to GitHub Pages via GitHub Actions.
 
-## Planned Automation & Basic SSDLC Controls
-- Automated build and deployment via GitHub Actions on pushes to `main` using least-privilege permissions.
+- **Live site:** https://bogo02.github.io/SSDLC-blog/
+- **Workflow:** `.github/workflows/deploy.yml` (`build-and-check` -> `deploy` on pushes to `main`)
+
+## Basic Security Hygiene
+- Static artifact deployment with no backend or database.
+- No hardcoded secrets or credentials in the repository.
+- Known non-blocking CI annotations (such as Node.js 20 action deprecation warnings) are tracked for future cleanup.
